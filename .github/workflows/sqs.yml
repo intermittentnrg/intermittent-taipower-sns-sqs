@@ -16,7 +16,7 @@ jobs:
             receive.rb
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: 3.4.7
+          ruby-version: 3.4.12
           bundler-cache: true
       - name: Commit user.name and email
         run: |
